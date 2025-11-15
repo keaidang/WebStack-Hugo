@@ -1,4 +1,4 @@
-baseURL               = "https://9o.pw/"
+baseURL               = "https://nav.9o.pw/"
 languageCode          = "zh-CN"
 title                 = "9o 网址导航"
 theme                 = "WebStack-Hugo"
